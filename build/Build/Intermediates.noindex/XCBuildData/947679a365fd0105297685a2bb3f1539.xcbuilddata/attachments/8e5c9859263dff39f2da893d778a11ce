@@ -1,0 +1,179 @@
+{
+  "" : {
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Brolendar-primary.dia",
+    "emit-module-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Brolendar-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Brolendar-primary-emit-module.dia",
+    "pch" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Brolendar-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Brolendar-primary.swiftdeps"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/BrolendarApp.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/BrolendarApp~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/ContentView.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Models/CalendarEvent.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarEvent~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Models/CalendarSource.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarSource~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Models/Group.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/Group~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Models/User.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/User~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Services/AuthService.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthService~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Services/CalendarService.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarService~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Services/GroupService.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupService~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/ViewModels/AuthViewModel.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/AuthViewModel~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/ViewModels/CalendarViewModel.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/CalendarViewModel~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/ViewModels/GroupViewModel.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupViewModel~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Views/GroupManagementView.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GroupManagementView~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Views/ImportCalendarView.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/ImportCalendarView~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Views/LoginView.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/LoginView~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/Brolendar/Views/MainCalendarView.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/MainCalendarView~partial.swiftmodule"
+  },
+  "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/kentineven/Documents/projet-perso/Brolendar/build/Build/Intermediates.noindex/Brolendar.build/Debug-iphonesimulator/Brolendar.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

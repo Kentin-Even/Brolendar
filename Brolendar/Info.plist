@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Brolendar a besoin d'accéder à vos calendriers pour synchroniser vos événements avec vos groupes.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Brolendar souhaite créer des événements dans vos calendriers pour vous aider à planifier vos rendez-vous.</string>
+</dict>
+</plist>
+
